@@ -235,7 +235,7 @@
       <li>その回の合言葉を、ひらがなで入れてください</li>
       <li>「録画を見る」から、録画が開きます</li>
     </ol>
-    <p class="note">合言葉は、よしこさんに個別に聞いてくださいね。一度ひらいた回は、この端末ではしばらく合言葉なしで見られます。</p>
+    <p class="note">合言葉は、よしこさんに個別に聞いてくださいね。</p>
   </section>
 
   <ul class="list" id="list"></ul>
@@ -261,8 +261,8 @@
     {id:'0316', md:'3/16',  slot:'月・夜', mins:57,  title:'お箸に宿る日本の心'},
   ];
 
-  const STORE_KEY = 'tj-archive-open';
-  const KEEP_DAYS = 30;
+  // 以前この端末に覚えさせた録画リンクは消す（見るたびに合言葉を入れる）
+  try{ localStorage.removeItem('tj-archive-open'); }catch(e){}
 
   // 全角半角をそろえ、カタカナをひらがなに、空白を除く（暗号化したときと同じ）
   const normalize = (s) => s.normalize('NFKC')
@@ -281,40 +281,41 @@
     return new TextDecoder().decode(plain);
   }
 
-  function loadOpened(){
-    try{
-      const all = JSON.parse(localStorage.getItem(STORE_KEY) || '{}');
-      const now = Date.now();
-      for (const id in all){ if (all[id].until < now) delete all[id]; }
-      return all;
-    }catch(e){ return {}; }
-  }
-  function saveOpened(id, url){
-    try{
-      const all = loadOpened();
-      all[id] = {url, until: Date.now() + KEEP_DAYS * 86400000};
-      localStorage.setItem(STORE_KEY, JSON.stringify(all));
-    }catch(e){}
-  }
-
   function showWatch(li, url){
     li.classList.add('open');
     li.querySelector('.state').textContent = 'ひらいています';
-    const panel = li.querySelector('.panel');
-    panel.innerHTML = '';
+    li.querySelector('form').hidden = true;
+    const box = document.createElement('div');
+    box.className = 'unlocked';
     const a = document.createElement('a');
     a.className = 'watch';
     a.href = url;
     a.target = '_blank';
     a.rel = 'noopener';
     a.textContent = '録画を見る';
+    // 録画を開いたら、すぐに鍵をかけ直す
+    a.addEventListener('click', () => setTimeout(() => lock(li), 500));
     const note = document.createElement('p');
     note.className = 'note';
     note.textContent = '録画が新しいタブで開きます。';
-    panel.append(a, note);
+    box.append(a, note);
+    li.querySelector('.panel').append(box);
   }
 
-  const opened = loadOpened();
+  function lock(li){
+    li.classList.remove('open');
+    li.querySelector('.state').textContent = '合言葉';
+    li.querySelector('.unlocked')?.remove();
+    const form = li.querySelector('form');
+    form.reset();
+    form.hidden = false;
+    form.querySelector('.btn').disabled = false;
+    form.querySelector('.msg').textContent = '';
+  }
+
+  // 「戻る」で画面が復元されたときも、鍵がかかった状態にする
+  window.addEventListener('pageshow', () => document.querySelectorAll('.item').forEach(lock));
+
   const list = document.getElementById('list');
 
   for (const s of SESSIONS){
@@ -343,7 +344,8 @@
       panel.hidden = !show;
       head.setAttribute('aria-expanded', String(show));
       const input = panel.querySelector('input');
-      if (show && input) input.focus();
+      if (show) input.focus();
+      else lock(li);
     });
     const form = li.querySelector('form');
     form.addEventListener('submit', async (e) => {
@@ -356,7 +358,6 @@
       msg.textContent = '';
       try{
         const url = await unseal(s.id, input.value);
-        saveOpened(s.id, url);
         showWatch(li, url);
       }catch(err){
         msg.textContent = '合言葉がちがうようです。ひらがなで、もう一度どうぞ';
@@ -365,7 +366,6 @@
       }
     });
     list.append(li);
-    if (opened[s.id]) showWatch(li, opened[s.id].url);
   }
 </script>
 </body>
