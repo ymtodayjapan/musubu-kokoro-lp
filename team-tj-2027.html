@@ -63,6 +63,30 @@ details,.entry{border-top:1px solid #a78b5659}summary,.entry{display:flex;align-
 .reel h3{margin-top:13px}
 }
 @media(prefers-reduced-motion:no-preference){.reel img{transition:transform .4s}.reel:hover img{transform:scale(1.025)}}
+
+
+
+
+
+
+
+
+#welcome{padding-top:0}
+#welcome small{border-top:1px solid #cebd98;padding-top:64px;letter-spacing:.1em}
+#welcome ul{display:grid;grid-template-columns:1fr 1fr;column-gap:5%;list-style:none;padding:0;margin:0;font:16px/1.8 sans-serif;letter-spacing:.025em}
+#welcome li{position:relative;padding:17px 0 17px 30px;border-bottom:1px solid #ddcfb5}
+#welcome li:before{position:absolute;left:2px;content:'✓';color:#896628;font-weight:bold}
+#welcome p{margin-top:36px;font:inherit;font-size:clamp(18px,1.6vw,22px);color:#73511f;text-align:center;text-wrap:balance}
+@media(max-width:950px){#welcome ul{grid-template-columns:1fr;font-size:15px}#welcome li{padding-block:13px}#welcome p{text-align:left;line-height:1.9}#welcome small{padding-top:44px}}
+@media(max-width:760px){#welcome h2{font-size:min(6.3vw,31px);margin-bottom:14px}}
+#profile{text-align:center;max-width:490px;margin-inline:auto;scroll-margin-top:30px}
+#profile h2{font-size:27px;letter-spacing:.12em;margin:28px 0 12px}
+#profile h2 span{display:block;color:#765925;font:12px Georgia;letter-spacing:.19em;margin-top:5px}
+#profile .role{font:14px/1.6 sans-serif;letter-spacing:0}
+#profile .motto{font:18px/1.8 'Hiragino Mincho ProN','Yu Mincho',serif;color:#71511e;border-top:1px solid #b3945b80;margin-top:22px;padding-top:20px}
+#profile .bio{text-align:left;font-size:15px;line-height:1.95;letter-spacing:.025em;margin-top:16px}
+#profile .btn{margin:24px auto 0;letter-spacing:0;gap:8px;padding:0 12px;font-size:clamp(13px,1.35vw,14px)}
+@media(max-width:950px){#profile+div{margin-top:54px}#profile .btn{font-size:clamp(13px,3.6vw,14px)}}
 </style>
 <header><a class="brand" href="https://todayjapan.net/" target="_blank" rel="noopener" aria-label="Today Japan 公式ホームページ（新しいタブで開く）"><img src="logo.jpg" alt="Today Japan"></a>
 <button aria-expanded="false" aria-controls="menu">MENU　☰</button>
@@ -79,7 +103,29 @@ details,.entry{border-top:1px solid #a78b5659}summary,.entry{display:flex;align-
 <p>TEAM Today Japanは、日本文化やマナー、コミュニケーションを学ぶ仲間が集う場所です。仲間と語り合い、日々の暮らしで試し、一人ではためらっていたことにも挑戦する。そうして、人生の経験値を一緒に増やしていきます。</p>
 <p>自分の可能性とチャンスを開く。<br>学びと体験の場として、TEAM Today Japanを運営しています。</p>
 </div></section>
-<section class="sand split message"><img class="portrait" src="assets/tj27-yoshiko.jpg" alt="増田美子" loading="lazy"><div><small>Message</small><h2>代表からのメッセージ</h2><p>日本を知ることは、自分の根っこを思い出すこと。<br>学びを日常に活かしながら、自分の命を最大限に輝かせていきましょう。</p>
+<section id="welcome" aria-labelledby="welcome-title">
+<small>こんな方におすすめです</small>
+<h2 id="welcome-title">こんな想い、ありませんか？</h2>
+<ul>
+<li>日本のことを、もっと知りたい。</li>
+<li>年齢を重ねても、自分を磨き続けたい。</li>
+<li>言葉やマナー、立ち居振る舞いに自信を持ちたい。</li>
+<li>自分の才能や経験を、誰かのために活かしたい。</li>
+<li>新しいことに挑戦したいけれど、一人では勇気が出ない。</li>
+<li>お互いの夢を応援し合える仲間に出会いたい。</li>
+<li>子どもたちや次の世代に、日本の素晴らしさを伝えたい。</li>
+<li>これからの人生を、もっと面白くしたい。</li>
+</ul>
+<p><strong>一つでも心に響くものがあったら、<wbr>私たちと一緒に人生の経験値を増やしてみませんか。</strong></p>
+</section>
+<section class="sand split message"><div id="profile"><img class="portrait" src="assets/tj27-yoshiko.jpg" alt="増田美子" loading="lazy">
+<h2>増田 美子<span lang="en">MASUDA YOSHIKO</span></h2>
+<div class="role">Today Japan株式会社 代表取締役</div>
+<p class="motto">人を育てる。人をむすぶ。<br>可能性をひらく。</p>
+<p class="bio">2005年に独立し、20年以上にわたり人材育成に携わる。企業での新入社員・管理職研修をはじめ、医療現場の接遇研修や講師養成、学校での講演、ビジネスマナー書籍の監修を手がける。</p>
+<p class="bio">言葉の力と日本の叡智を通して、一人ひとりの可能性をひらく教育を実践している。</p>
+<a class="btn" href="https://todayjapan.net/greeting/" target="_blank" rel="noopener" aria-label="増田美子の活動プロフィールを見る（公式サイトを新しいタブで開く）">増田美子の活動プロフィールを見る<span aria-hidden="true">↗</span></a></div>
+<div><small>Message</small><h2>代表からのメッセージ</h2><p>日本を知ることは、自分の根っこを思い出すこと。<br>学びを日常に活かしながら、自分の命を最大限に輝かせていきましょう。</p>
 <p>永続と循環の本当の意味がわかります。</p>
 <p class="musubu">人をむすぶ。<br>次世代をむすぶ。<br>世界をむすぶ。</p>
 <p>自分の命を活かして、誰かの命を活かす。</p>
