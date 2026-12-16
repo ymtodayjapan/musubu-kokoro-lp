@@ -31,6 +31,38 @@ details,.entry{border-top:1px solid #a78b5659}summary,.entry{display:flex;align-
 .schedule span{padding:1px 10px;border:1px solid #bca572;border-radius:4px;font-size:13px}
 #openchat .btn{margin-top:22px;gap:12px;padding:0 17px;background:#245441}
 #openchat .btn:hover{background:#17382b}
+
+.reel-section{background:#f3eee2;overflow:hidden}
+.reel-section h2{margin-bottom:16px;text-wrap:balance}
+.reel-section h2 span{display:inline-block}
+.reel-section .lead{max-width:44em}
+.reel-list{display:grid;grid-template-columns:repeat(3,1fr);gap:3%;margin-top:38px}
+.reel{display:block;min-width:0}
+.reel img{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover}
+.reel figure{margin:0;overflow:hidden;border-radius:4px;background:#e9dfcb}
+.reel h3{line-height:1.6;font-size:clamp(18px,1.5vw,22px);margin:20px 0 8px;letter-spacing:.025em}
+.reel p{font-size:15px;line-height:1.85}
+.reel .watch{display:inline-block;margin-top:14px;font:14px/2 sans-serif;color:#72531c;border-bottom:1px solid #b89960}
+.reel:hover .watch{color:#272a21;border-color:currentColor}
+.reel-nav{display:none}
+@media(min-width:761px){
+#collaboration{display:grid;grid-template-columns:34% 1fr;gap:5%;align-items:start}
+#collaboration .reel-list{grid-template-columns:1fr 1fr;gap:5%;margin-top:0}
+#collaboration h2{font-size:clamp(24px,2.25vw,34px)}
+#collaboration h2 span{display:block}
+}
+@media(max-width:760px){
+.reel-section h2{font-size:clamp(23px,6vw,30px)}
+.reel-nav{display:flex;align-items:center;gap:10px;margin:20px 0 12px;color:#73551e;font:14px Georgia}
+.reel-nav output{margin-right:auto;letter-spacing:.12em}
+.reel-nav button{display:block;width:44px;height:44px;padding:0;border:1px solid #a78b56;background:transparent;border-radius:50%;color:inherit;font-size:21px}
+.reel-nav button:disabled{opacity:.36}
+.reel-list{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin:0 -7vw;padding:3px 7vw 10px;scroll-padding-left:7vw;scrollbar-width:none}
+.reel{flex:0 0 min(69vw,290px);scroll-snap-align:start}
+.reel-list:after{content:'';flex:0 0 max(0px,calc(86vw - min(69vw,290px) - 16px))}
+.reel h3{margin-top:13px}
+}
+@media(prefers-reduced-motion:no-preference){.reel img{transition:transform .4s}.reel:hover img{transform:scale(1.025)}}
 </style>
 <header><a class="brand" href="https://todayjapan.net/" target="_blank" rel="noopener" aria-label="Today Japan 公式ホームページ（新しいタブで開く）"><img src="logo.jpg" alt="Today Japan"></a>
 <button aria-expanded="false" aria-controls="menu">MENU　☰</button>
@@ -67,8 +99,25 @@ details,.entry{border-top:1px solid #a78b5659}summary,.entry{display:flex;align-
 <details><summary><i>05</i>自分の才能を活かして企画をつくる</summary><p>アイデアが形になるまでの過程を知り、自分の挑戦のヒントにします。<br>「誰に、何を届けたいか」を考え、自分の才能を活かして、自分で企画を立てる力を育てます。</p></details>
 <details><summary><i>06</i>気軽に語り合える仲間と出会う</summary><p>定例のオンラインミーティングや食事会で、日々の気づきや、やってみたいことを語り合います。<br>応援の実践。</p></details>
 <details><summary><i>07</i>仲間と企画を形にする</summary><p>得意なことを持ち寄り、仲間と一緒にできることを考えます。<br>一人ではできない大きな企画を通して、「むすぶ心」を実践する場をつくります。<br><br>「むすぶレッドカーペット」は、TEAM Today Japanのメンバーで作り上げた企画です。</p></details></div></section>
-<section id="records" class="sand"><small>Activity archive</small><h2>2026年の活動実績</h2><h3>定例Zoomで学んだテーマ</h3>
+<section id="records" class="reel-section"><div><small>Our journey 2026</small><h2>仲間と重ねた、<wbr><span>人生の経験値。</span></h2><p class="lead">学んだことを、日常で活かす。仲間と出会い、新しいことに挑戦する。<br>一人では踏み出せなかった一歩を、仲間と一緒に。</p></div><div class="reel-nav"><output aria-live="polite">01 / 03</output><button type="button" aria-label="前のリール" disabled>←</button><button type="button" aria-label="次のリール">→</button></div><div class="reel-list">
+<a class="reel" href="https://www.instagram.com/reel/DewbM47Ml5u/" target="_blank" rel="noopener">
+<figure><img src="assets/reels/DewbM47Ml5u.jpg" loading="lazy" alt=""></figure>
+<h3>世界のマナーを食卓で学ぶ</h3><p>なぜ、その国ではそう食べるのでしょう。食事の作法に込められた思いを知り、日本の食卓も見つめ直します。</p><span class="watch">Instagramでリールを見る　↗</span></a>
+<a class="reel" href="https://www.instagram.com/reel/Dd6L4cds7tA/" target="_blank" rel="noopener">
+<figure><img src="assets/reels/Dd6L4cds7tA.jpg" loading="lazy" alt=""></figure>
+<h3>自分の名前を愛する日</h3><p>毎日呼ばれている自分の名前。文字の形に目を向けて、自分の名前の新たな魅力に出会う時間です。</p><span class="watch">Instagramでリールを見る　↗</span></a>
+<a class="reel" href="https://www.instagram.com/reel/DdEQu8bsckY/" target="_blank" rel="noopener">
+<figure><img src="assets/reels/DdEQu8bsckY.jpg" loading="lazy" alt=""></figure>
+<h3>世界と話そう。日本を伝えよう。</h3><p>海外から訪れた方に勇気を出して声をかける。自分の言葉で日本を伝える。英語も歌やリズムをコミュニケーション。</p><span class="watch">Instagramでリールを見る　↗</span></a></div></section>
+<section id="zoom"><small>Activity archive</small><h2>2026年の定例Zoomの学び</h2>
 <div id="dates"></div></section>
+<section id="collaboration" class="reel-section"><div><small>Collaboration</small><h2>仲間の才能が<span>花ひらく、</span><wbr><span>コラボレーション</span></h2><p class="lead">自分では当たり前だと思っていることが、誰かにとっては特別なものかもしれません。<br><br>大好きな街を案内する。仲間の夢を一緒に応援する。<br>それぞれの得意なことや思いがご縁をむすんだ、二つのエピソードです。</p></div><div class="reel-nav"><output aria-live="polite">01 / 02</output><button type="button" aria-label="前のリール" disabled>←</button><button type="button" aria-label="次のリール">→</button></div><div class="reel-list">
+<a class="reel" href="https://www.instagram.com/reel/DbXMHkOMkJq/" target="_blank" rel="noopener">
+<figure><img src="assets/reels/DbXMHkOMkJq.jpg" loading="lazy" alt=""></figure>
+<h3>地元の魅力を、一緒に伝える</h3><p>明石の魅力を伝えているちょこまさん。おすすめのお店を教えていただき、魚の棚商店街を訪ねました。</p><span class="watch">Instagramでリールを見る　↗</span></a>
+<a class="reel" href="https://www.instagram.com/reel/Dbau3UhDMV0/" target="_blank" rel="noopener">
+<figure><img src="assets/reels/Dbau3UhDMV0.jpg" loading="lazy" alt=""></figure>
+<h3>仲間の新しい挑戦を応援する</h3><p>マルシェを開催したマイちゃんの次の夢は、みんなが集まれるカフェづくり。仲間と一緒に、その一歩を応援します。</p><span class="watch">Instagramでリールを見る　↗</span></a></div></section>
 <section id="voices" class="split"><div><small>Member interviews</small><h2>メンバーインタビュー</h2></div>
 <!-- 掲載許可後、下のdiv内を差し替え。写真は <img class="media" src="assets/voice.jpg" alt="説明"> 動画は <video class="media" controls playsinline preload="none" src="assets/voice.mp4"></video> -->
 <div><p>ただいま、メンバーの声をご紹介する準備をしています。</p></div></section>
@@ -85,7 +134,7 @@ details,.entry{border-top:1px solid #a78b5659}summary,.entry{display:flex;align-
 <section class="ink join" id="line"><small>Join us</small><h2>次の一歩を、ご一緒に。</h2><p>2027年の新規メンバー募集は準備中です。</p><p class="talent">アナタの才能はもっともっと光輝く！</p><p>ご興味のある方は、公式LINEでつながりませんか。</p><a class="btn" href="https://line.me/R/oaMessage/%40380sjdrf">公式LINEでトークを開く <span>↗</span></a></section>
 </main><footer><img width="145" src="logo.jpg" alt="Today Japan">© Today Japan株式会社<a href="#top">ページ上部へ ↑</a></footer>
 <script>
-const button=document.querySelector('button'),menu=document.querySelector('nav');
+const button=document.querySelector('header button'),menu=document.querySelector('nav');
 function toggle(show){menu.classList.toggle('open',show);button.setAttribute('aria-expanded',show);button.textContent=show?'閉じる　×':'MENU　☰'}
 button.onclick=()=>toggle(!menu.classList.contains('open'));menu.onclick=()=>toggle(false);document.onkeydown=e=>{if(e.key==='Escape')toggle(false)};
 const meetings=[
@@ -98,4 +147,13 @@ const meetings=[
 ['11.09','50音図'],
 ['12.14','ご縁は天命が運んでくる']];
 document.querySelector('#dates').innerHTML=meetings.map(([date,title])=>'<div class="entry"><time>'+date+'</time>'+title+'</div>').join('');
+
+document.querySelectorAll('.reel-section').forEach(section=>{
+ const list=section.querySelector('.reel-list'), cards=[...list.children], [prev,next]=section.querySelectorAll('button');
+ const step=()=>cards[1].offsetLeft-cards[0].offsetLeft;
+ const current=()=>Math.max(0,Math.min(cards.length-1,Math.round(list.scrollLeft/(step()||1))));
+ function refresh(){const i=current();prev.disabled=i===0;next.disabled=i===cards.length-1;section.querySelector('output').textContent='0'+(i+1)+' / 0'+cards.length}
+ function move(d){list.scrollTo({left:(current()+d)*step(),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+ prev.onclick=()=>move(-1);next.onclick=()=>move(1);list.addEventListener('scroll',refresh,{passive:true});window.addEventListener('resize',refresh);refresh();
+});
 </script></html>
