@@ -12,69 +12,194 @@ details,.entry{border-top:1px solid #a78b5659}summary,.entry{display:flex;align-
 @media(max-width:700px){.hero{height:clamp(565px,81svh,740px);padding:0 6% 105px;align-items:end}.hero img,.hero video{object-position:76% center;height:74%}.hero:after{background:linear-gradient(transparent 29%,#111d2066 45%,#152121 74%)}h1{font-size:9vw;margin:16px 0 10px}.hero small{font-size:12px}.hero p{font-size:16px}.credit{font-size:10px;bottom:7%}h2{font-size:6.6vw}section p{font-size:15px}summary,.entry{font-size:16px;gap:10px}footer{flex-wrap:wrap;gap:12px}footer img{display:none}details p{padding-left:0}.signature{font-size:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-.reels,#dates{display:grid;grid-template-columns:1fr 1fr;column-gap:5%}
-.reels a{padding:18px 0;border-top:1px solid #ad925777;display:flex;align-items:center;justify-content:space-between;line-height:1.7}
-.reels span{color:#785820;font-size:19px}
-.reels a:hover{color:#785820;text-decoration:underline}
-#records h3{margin-top:42px}
-#next{background:#f6f1e5}
-#next em{display:block;color:#866222;font-style:normal;font-size:22px;margin:20px 0}
-#vision b{border:1px solid #d7be8975;border-radius:50%;width:88px;text-align:center;line-height:86px}
-nav{max-height:80svh;overflow:auto}
-.hero small{font-size:clamp(13px,1.25vw,22px)}
-.hero:after{pointer-events:none}
-@media(max-width:950px){.reels,#dates{display:block}}
-@media(max-width:700px){.hero img{object-position:71% center;height:83%}.hero:after{background:linear-gradient(transparent 25%,#131d2070 47%,#152121 83%)}.hero small{letter-spacing:.14em}.hero{padding-bottom:94px}.join .btn{padding:0 16px;gap:12px}.reels{font-size:15px}#vision h2{font-size:5.7vw}.signature{font-size:14px}}
+.hero{background:#fff6e6;color:#33271f;height:clamp(510px,49vw,850px)}
+.hero:after{background:linear-gradient(90deg,#fffaf0ad,transparent 60%)}
+.hero small,.scroll{color:#70471b}.scroll span{border-color:#956f3e;background:#fffaf2de}
+.portrait{width:150px;border-radius:50%;outline:1px solid #ba9755;outline-offset:8px;margin:10px auto}
+.sand.split:has(.portrait){grid-template-columns:30% 1fr}
+@media(max-width:950px){.hero img{object-position:54% center}.hero h1{font-size:4.7vw}}
+@media(max-width:700px){.hero{height:clamp(560px,80svh,760px);padding-bottom:99px}.hero img{height:58%;object-position:95% center}.hero:after{background:linear-gradient(transparent 35%,#fff6e6 58%)}.hero h1{font-size:min(9vw,45px)}.scroll{bottom:5%}}
+.message{align-items:start}.message p+p{margin-top:1.2em}.message .musubu,.message .closing{font-family:inherit;color:#71511e}.message .musubu{font-size:21px;letter-spacing:.14em;border-left:1px solid #b3945b;padding-left:22px}.message .closing{border-top:1px solid #b3945b80;padding-top:20px;font-size:18px;line-break:strict}.message .signature{font-size:16px}
+@media(max-width:700px){.message .closing{font-size:clamp(14px,3.9vw,17px);letter-spacing:0}.message .signature{font-size:14px}}
+#about{align-items:start}#about p+p{margin-top:1.3em}
+.instagram{display:flex;align-items:center;gap:10px;width:fit-content;margin:14px 0 0 auto;padding:0 16px;min-height:46px;color:#684a1c;border:1px solid #a78b56;border-radius:28px;font:14px sans-serif}.instagram:hover,.instagram:focus-visible{background:#fffaf0}
+.message .closing{font-size:clamp(14px,3.7vw,18px)}
+#next p+p,#next .btn{margin-top:1.25em}#next time{font:inherit;white-space:nowrap}#next .btn{padding-inline:18px;gap:12px}
+.join .talent{margin:1em 0;color:#e5c78c;font-family:inherit;font-size:clamp(15px,4.7vw,25px);letter-spacing:.025em;line-height:1.7}
+#openchat h2{font-size:clamp(24px,2.2vw,32px);margin-bottom:18px;word-break:keep-all}
+.schedule{display:flex;align-items:center;gap:12px;flex-wrap:wrap;color:#73551e;font-weight:600}
+.schedule span{padding:1px 10px;border:1px solid #bca572;border-radius:4px;font-size:13px}
+#openchat .btn{margin-top:22px;gap:12px;padding:0 17px;background:#245441}
+#openchat .btn:hover{background:#17382b}
+
+.reel-section{background:#f3eee2;overflow:hidden}
+.reel-section h2{margin-bottom:16px;text-wrap:balance}
+.reel-section h2 span{display:inline-block}
+.reel-section .lead{max-width:44em}
+.reel-list{display:grid;grid-template-columns:repeat(3,1fr);gap:3%;margin-top:38px}
+.reel{display:block;min-width:0}
+.reel img{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover}
+.reel figure{margin:0;overflow:hidden;border-radius:4px;background:#e9dfcb}
+.reel h3{line-height:1.6;font-size:clamp(18px,1.5vw,22px);margin:20px 0 8px;letter-spacing:.025em}
+.reel p{font-size:15px;line-height:1.85}
+.reel .watch{display:inline-block;margin-top:14px;font:14px/2 sans-serif;color:#72531c;border-bottom:1px solid #b89960}
+.reel:hover .watch{color:#272a21;border-color:currentColor}
+.reel-nav{display:none}
+@media(min-width:761px){
+#collaboration{display:grid;grid-template-columns:34% 1fr;gap:5%;align-items:start}
+#collaboration .reel-list{grid-template-columns:1fr 1fr;gap:5%;margin-top:0}
+#collaboration h2{font-size:clamp(24px,2.25vw,34px)}
+#collaboration h2 span{display:block}
+}
+@media(max-width:760px){
+.reel-section h2{font-size:clamp(23px,6vw,30px)}
+.reel-nav{display:flex;align-items:center;gap:10px;margin:20px 0 12px;color:#73551e;font:14px Georgia}
+.reel-nav output{margin-right:auto;letter-spacing:.12em}
+.reel-nav button{display:block;width:44px;height:44px;padding:0;border:1px solid #a78b56;background:transparent;border-radius:50%;color:inherit;font-size:21px}
+.reel-nav button:disabled{opacity:.36}
+.reel-list{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;margin:0 -7vw;padding:3px 7vw 10px;scroll-padding-left:7vw;scrollbar-width:none}
+.reel{flex:0 0 min(69vw,290px);scroll-snap-align:start}
+.reel-list:after{content:'';flex:0 0 max(0px,calc(86vw - min(69vw,290px) - 16px))}
+.reel h3{margin-top:13px}
+}
+@media(prefers-reduced-motion:no-preference){.reel img{transition:transform .4s}.reel:hover img{transform:scale(1.025)}}
+
+
+
+
+
+
+
+
+#welcome{padding-top:0}
+#welcome small{border-top:1px solid #cebd98;padding-top:64px;letter-spacing:.1em}
+#welcome ul{display:grid;grid-template-columns:1fr 1fr;column-gap:5%;list-style:none;padding:0;margin:0;font:16px/1.8 sans-serif;letter-spacing:.025em}
+#welcome li{position:relative;padding:17px 0 17px 30px;border-bottom:1px solid #ddcfb5}
+#welcome li:before{position:absolute;left:2px;content:'✓';color:#896628;font-weight:bold}
+#welcome p{margin-top:36px;font:inherit;font-size:clamp(18px,1.6vw,22px);color:#73511f;text-align:center;text-wrap:balance}
+@media(max-width:950px){#welcome ul{grid-template-columns:1fr;font-size:15px}#welcome li{padding-block:13px}#welcome p{text-align:left;line-height:1.9}#welcome small{padding-top:44px}}
+@media(max-width:760px){#welcome h2{font-size:min(6.3vw,31px);margin-bottom:14px}}
+#profile{text-align:center;max-width:490px;margin-inline:auto;scroll-margin-top:30px}
+#profile h2{font-size:27px;letter-spacing:.12em;margin:28px 0 12px}
+#profile h2 span{display:block;color:#765925;font:12px Georgia;letter-spacing:.19em;margin-top:5px}
+#profile .role{font:14px/1.6 sans-serif;letter-spacing:0}
+#profile .motto{font:18px/1.8 'Hiragino Mincho ProN','Yu Mincho',serif;color:#71511e;border-top:1px solid #b3945b80;margin-top:22px;padding-top:20px}
+#profile .bio{text-align:left;font-size:15px;line-height:1.95;letter-spacing:.025em;margin-top:16px}
+#profile .btn{margin:24px auto 0;letter-spacing:0;gap:8px;padding:0 12px;font-size:clamp(13px,1.35vw,14px)}
+@media(max-width:950px){#profile+div{margin-top:54px}#profile .btn{font-size:clamp(13px,3.6vw,14px)}}
 </style>
-<header><a class="brand" href="#top"><img src="logo.jpg" alt="Today Japan"></a>
+<header><a class="brand" href="https://todayjapan.net/" target="_blank" rel="noopener" aria-label="Today Japan 公式ホームページ（新しいタブで開く）"><img src="logo.jpg" alt="Today Japan"></a>
 <button aria-expanded="false" aria-controls="menu">MENU　☰</button>
-<nav id="menu"><a href="#about">私たちについて</a><a href="#vision">教育理念</a><a href="#records">活動実績</a><a href="#voices">メンバーの声</a><a href="#next">2027年の挑戦</a><a class="btn" href="#line">公式LINE <span>↓</span></a></nav></header>
+<nav id="menu"><a href="#about">私たちについて</a><a href="#vision">教育理念</a><a href="#records">活動実績</a><a href="#voices">メンバーの声</a><a href="#next">2027年の挑戦</a><a class="btn" href="https://line.me/R/oaMessage/%40380sjdrf">公式LINE <span>↗</span></a></nav></header>
 <main id="top">
 <div class="hero">
 <!-- メイン写真。動画の場合は img を video muted playsinline controls poster="..." src="..." に変更し、操作部分の重なりを確認 -->
-<img src="assets/nagoya-scene.jpg" alt="名古屋城を背景に地図を広げて交流する人々のイメージ">
+<img src="assets/tj27-musubi.jpg" alt="和紙の上で花の形に結んだ紅白と金の水引">
 <div><small>TEAM Today Japan　2027</small><h1>品格を磨き、<br>可能性をひらく。</h1><p>学ぶ・むすぶ・挑戦する。</p></div>
-<a class="scroll" href="#about"><span>↓</span> Scroll</a><div class="credit">交流のイメージ｜名古屋城</div></div>
-<section id="about" class="split"><div><small>About us</small><h2>TEAM Today Japanとは</h2></div><p>誰かを励ましたいとき、どんな言葉をかけますか。海外の方に「いただきます」の意味を聞かれたら、どう伝えますか。<br><br>TEAM Today Japanは、日本文化やマナー、コミュニケーションを学ぶ仲間が集う場所です。仲間と語り合い、日々の暮らしで試し、一人ではためらっていたことにも挑戦する。そうして、人生の経験値を一緒に増やしていきます。</p></section>
-<section class="sand split"><img class="portrait" src="assets/member-yoshiko.jpg" alt="増田美子" loading="lazy"><div><small>Message</small><h2>代表からのメッセージ</h2><p>日本を知ることは、自分の根っこを思い出すこと。<br>学びを日常に活かしながら、自分の命を最大限に輝かせていきましょう。</p><div class="signature">Today Japan株式会社　代表　増田 美子</div></div></section>
-<section id="vision" class="ink"><small>Philosophy</small><h2>私たちが大切にする、心・礼・和</h2><div class="three">
-<article><b>心</b><h3>自信につながる言葉がけ</h3><p>「がんばって」に、相手のどんな努力を見てきたかを添えてみる。小さなひと言が、次の一歩を支えます。</p></article>
-<article><b>礼</b><h3>信頼につながるマナーと所作</h3><p>相手が受け取りやすいように、器にそっと手を添える。目の前の人への思いやりを、しぐさで伝えます。</p></article>
-<article><b>和</b><h3>誇りが育つ日本の教養</h3><p>「いただきます」と言うとき、誰の顔が浮かびますか。身近な習慣に込められた思いを、自分の言葉で語れるように。</p></article></div></section>
-<section class="split"><div><small>Seven values</small><h2>コミュニティの<br>7つの価値</h2></div><div>
-<details open><summary><i>01</i>日本の文化を身近に感じる</summary><p>お箸の使い方や季節の行事を入り口に、暮らしの中に息づく知恵を見つけます。</p></details>
-<details><summary><i>02</i>ふるまいに自信がつく</summary><p>器の持ち方や挨拶の所作を学び、人と会うときや食事の席で試します。</p></details>
-<details><summary><i>03</i>人を励ます言葉が増える</summary><p>自分にも、家族や仕事仲間にも、力が湧いてくる言葉を選ぶ練習をします。</p></details>
-<details><summary><i>04</i>自分の軸を見つめる</summary><p>「どう伝えるか」とともに「どんな自分でありたいか」を考えます。</p></details>
-<details><summary><i>05</i>挑戦の舞台裏を知る</summary><p>企画が生まれたきっかけや、形になるまでの工夫を聞き、自分の挑戦のヒントにします。</p></details>
-<details><summary><i>06</i>気軽に語り合える仲間と出会う</summary><p>定例のオンラインミーティングや食事会で、日々の気づきや、やってみたいことを語り合います。</p></details>
-<details><summary><i>07</i>仲間と企画を形にする</summary><p>得意なことを持ち寄り、仲間と一緒にできることを考えます。</p></details></div></section>
-<section id="records" class="sand"><small>Activity archive</small><h2>2026年の活動実績</h2><h3>定例Zoomで学んだテーマ</h3>
-<div id="dates"></div><h3>活動の様子を動画で見る</h3><p>Instagramのリールが開きます。</p><div class="reels"><a href="https://www.instagram.com/reel/DWQkdxUEoEs/" target="_blank" rel="noopener">むすぶご縁の会<span>↗</span></a>
-<a href="https://www.instagram.com/reel/DdEQu8bsckY/" target="_blank" rel="noopener">世界と話そう。日本を伝えよう。<span>↗</span></a>
-<a href="https://www.instagram.com/reel/DewbM47Ml5u/" target="_blank" rel="noopener">世界マナー講座<span>↗</span></a>
-<a href="https://www.instagram.com/reel/Dd6L4cds7tA/" target="_blank" rel="noopener">自分の名前を愛する講座<span>↗</span></a>
-<a href="https://www.instagram.com/reel/Dbau3UhDMV0/" target="_blank" rel="noopener">メンバーとのコラボレーション ①<span>↗</span></a>
-<a href="https://www.instagram.com/reel/DbXMHkOMkJq/" target="_blank" rel="noopener">メンバーとのコラボレーション ②<span>↗</span></a>
+<a class="scroll" href="#about"><span>↓</span> Scroll</a></div>
+<section id="about" class="split"><div><small>About us</small><h2>TEAM Today Japanとは</h2></div><div>
+<p>誰かを励ましたいとき、どんな言葉をかけますか。<br>海外の方に「いただきます」の意味を聞かれたら、どう伝えますか。</p>
+<p>私は、日本人が日本のことを知らないことが、静かで大きな課題だと思っています。</p>
+<p>TEAM Today Japanは、日本文化やマナー、コミュニケーションを学ぶ仲間が集う場所です。仲間と語り合い、日々の暮らしで試し、一人ではためらっていたことにも挑戦する。そうして、人生の経験値を一緒に増やしていきます。</p>
+<p>自分の可能性とチャンスを開く。<br>学びと体験の場として、TEAM Today Japanを運営しています。</p>
 </div></section>
+<section id="welcome" aria-labelledby="welcome-title">
+<small>こんな方におすすめです</small>
+<h2 id="welcome-title">こんな想い、ありませんか？</h2>
+<ul>
+<li>日本のことを、もっと知りたい。</li>
+<li>年齢を重ねても、自分を磨き続けたい。</li>
+<li>言葉やマナー、立ち居振る舞いに自信を持ちたい。</li>
+<li>自分の才能や経験を、誰かのために活かしたい。</li>
+<li>新しいことに挑戦したいけれど、一人では勇気が出ない。</li>
+<li>お互いの夢を応援し合える仲間に出会いたい。</li>
+<li>子どもたちや次の世代に、日本の素晴らしさを伝えたい。</li>
+<li>これからの人生を、もっと面白くしたい。</li>
+</ul>
+<p><strong>一つでも心に響くものがあったら、<wbr>私たちと一緒に人生の経験値を増やしてみませんか。</strong></p>
+</section>
+<section class="sand split message"><div id="profile"><img class="portrait" src="assets/tj27-yoshiko.jpg" alt="増田美子" loading="lazy">
+<h2>増田 美子<span lang="en">MASUDA YOSHIKO</span></h2>
+<div class="role">Today Japan株式会社 代表取締役</div>
+<p class="motto">人を育てる。人をむすぶ。<br>可能性をひらく。</p>
+<p class="bio">2005年に独立し、20年以上にわたり人材育成に携わる。企業での新入社員・管理職研修をはじめ、医療現場の接遇研修や講師養成、学校での講演、ビジネスマナー書籍の監修を手がける。</p>
+<p class="bio">言葉の力と日本の叡智を通して、一人ひとりの可能性をひらく教育を実践している。</p>
+<a class="btn" href="https://todayjapan.net/greeting/" target="_blank" rel="noopener" aria-label="増田美子の活動プロフィールを見る（公式サイトを新しいタブで開く）">増田美子の活動プロフィールを見る<span aria-hidden="true">↗</span></a></div>
+<div><small>Message</small><h2>代表からのメッセージ</h2><p>日本を知ることは、自分の根っこを思い出すこと。<br>学びを日常に活かしながら、自分の命を最大限に輝かせていきましょう。</p>
+<p>永続と循環の本当の意味がわかります。</p>
+<p class="musubu">人をむすぶ。<br>次世代をむすぶ。<br>世界をむすぶ。</p>
+<p>自分の命を活かして、誰かの命を活かす。</p>
+<p>一人ひとりが自分らしく生き、互いの才能を活かし合った先に、豊かさの循環が生まれる。</p>
+<p>日本のことを知ることは、自分の命の価値を知り、人生を豊かにすることにもつながる。</p>
+<p class="closing"><strong>ご縁にありがとう。<br>そして次は、アナタが誰かの素敵なご縁になる。</strong></p><div class="signature">Today Japan株式会社　代表　増田 美子</div>
+<a class="instagram" href="https://www.instagram.com/yoshicom_k?dmpr=MTd4emNmOHU5emRnZQ%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener" aria-label="むすぶ心を発信する人（Instagramを新しいタブで開く）"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="6"/><circle cx="12" cy="12" r="4.6"/><circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"/></svg>むすぶ心を発信する人<span aria-hidden="true">↗</span></a></div></section>
+<section id="vision" class="ink"><small>Philosophy</small><h2>私たちが大切にする、心・礼・和</h2><div class="three">
+<article><b>心</b><h3>自信につながる言葉がけ</h3><p>言葉が自分を育てます。<br>言葉の力を最大限に活かす。<br>何歳からだって心美人になる。</p></article>
+<article><b>礼</b><h3>信頼につながるマナーと所作</h3><p>あいさつから始まる。<br>そして手を添える。<br>目の前の人への思いやりをしぐさから伝えます。</p></article>
+<article><b>和</b><h3>誇りが育つ日本の教養</h3><p>すべてのものに命を見てそれを生かそうとする精神性。<br>自分が今この時代に生きている共存と感謝の心。<br><br>むすびの心。</p></article></div></section>
+<section class="split"><div><small>Seven values</small><h2>コミュニティの<br>7つの価値</h2></div><div>
+<details open><summary><i>01</i>日本の文化を身近に感じる</summary><p>今日を生きる。<br>「いただきます」の本来の意味。<br>お箸の使い方や季節の行事を入り口に、暮らしの中に息づく知恵を見つけます。</p></details>
+<details><summary><i>02</i>「また会いたい」と思われる人になる</summary><p>日本人が大切にしてきた精神性や所作を学びます。人と会うときの表情や姿勢、挨拶が相手にどんな印象を与えるかを意識し、思いやりが伝わるふるまいを身につけます。</p></details>
+<details><summary><i>03</i>人を励ます言葉が増える</summary><p>自分にも、家族や仕事仲間にも、力が湧いてくる言葉を選べる環境があります。</p></details>
+<details><summary><i>04</i>自分の軸を見つめる</summary><p>「どう伝えるか」とともに「どんな自分でありたいか」を考えます。<br>本学と末学を学びます。</p></details>
+<details><summary><i>05</i>自分の才能を活かして企画をつくる</summary><p>アイデアが形になるまでの過程を知り、自分の挑戦のヒントにします。<br>「誰に、何を届けたいか」を考え、自分の才能を活かして、自分で企画を立てる力を育てます。</p></details>
+<details><summary><i>06</i>気軽に語り合える仲間と出会う</summary><p>定例のオンラインミーティングや食事会で、日々の気づきや、やってみたいことを語り合います。<br>応援の実践。</p></details>
+<details><summary><i>07</i>仲間と企画を形にする</summary><p>得意なことを持ち寄り、仲間と一緒にできることを考えます。<br>一人ではできない大きな企画を通して、「むすぶ心」を実践する場をつくります。<br><br>「むすぶレッドカーペット」は、TEAM Today Japanのメンバーで作り上げた企画です。</p></details></div></section>
+<section id="records" class="reel-section"><div><small>Our journey 2026</small><h2>仲間と重ねた、<wbr><span>人生の経験値。</span></h2><p class="lead">学んだことを、日常で活かす。仲間と出会い、新しいことに挑戦する。<br>一人では踏み出せなかった一歩を、仲間と一緒に。</p></div><div class="reel-nav"><output aria-live="polite">01 / 03</output><button type="button" aria-label="前のリール" disabled>←</button><button type="button" aria-label="次のリール">→</button></div><div class="reel-list">
+<a class="reel" href="https://www.instagram.com/reel/DewbM47Ml5u/" target="_blank" rel="noopener">
+<figure><img src="assets/reels/DewbM47Ml5u.jpg" loading="lazy" alt=""></figure>
+<h3>世界のマナーを食卓で学ぶ</h3><p>なぜ、その国ではそう食べるのでしょう。食事の作法に込められた思いを知り、日本の食卓も見つめ直します。</p><span class="watch">Instagramでリールを見る　↗</span></a>
+<a class="reel" href="https://www.instagram.com/reel/Dd6L4cds7tA/" target="_blank" rel="noopener">
+<figure><img src="assets/reels/Dd6L4cds7tA.jpg" loading="lazy" alt=""></figure>
+<h3>自分の名前を愛する日</h3><p>毎日呼ばれている自分の名前。文字の形に目を向けて、自分の名前の新たな魅力に出会う時間です。</p><span class="watch">Instagramでリールを見る　↗</span></a>
+<a class="reel" href="https://www.instagram.com/reel/DdEQu8bsckY/" target="_blank" rel="noopener">
+<figure><img src="assets/reels/DdEQu8bsckY.jpg" loading="lazy" alt=""></figure>
+<h3>世界と話そう。日本を伝えよう。</h3><p>海外から訪れた方に勇気を出して声をかける。自分の言葉で日本を伝える。英語も歌やリズムをコミュニケーション。</p><span class="watch">Instagramでリールを見る　↗</span></a></div></section>
+<section id="zoom"><small>Activity archive</small><h2>2026年の定例Zoomの学び</h2>
+<div id="dates"></div></section>
+<section id="collaboration" class="reel-section"><div><small>Collaboration</small><h2>仲間の才能が<span>花ひらく、</span><wbr><span>コラボレーション</span></h2><p class="lead">自分では当たり前だと思っていることが、誰かにとっては特別なものかもしれません。<br><br>大好きな街を案内する。仲間の夢を一緒に応援する。<br>それぞれの得意なことや思いがご縁をむすんだ、二つのエピソードです。</p></div><div class="reel-nav"><output aria-live="polite">01 / 02</output><button type="button" aria-label="前のリール" disabled>←</button><button type="button" aria-label="次のリール">→</button></div><div class="reel-list">
+<a class="reel" href="https://www.instagram.com/reel/DbXMHkOMkJq/" target="_blank" rel="noopener">
+<figure><img src="assets/reels/DbXMHkOMkJq.jpg" loading="lazy" alt=""></figure>
+<h3>地元の魅力を、一緒に伝える</h3><p>明石の魅力を伝えているちょこまさん。おすすめのお店を教えていただき、魚の棚商店街を訪ねました。</p><span class="watch">Instagramでリールを見る　↗</span></a>
+<a class="reel" href="https://www.instagram.com/reel/Dbau3UhDMV0/" target="_blank" rel="noopener">
+<figure><img src="assets/reels/Dbau3UhDMV0.jpg" loading="lazy" alt=""></figure>
+<h3>仲間の新しい挑戦を応援する</h3><p>マルシェを開催したマイちゃんの次の夢は、みんなが集まれるカフェづくり。仲間と一緒に、その一歩を応援します。</p><span class="watch">Instagramでリールを見る　↗</span></a></div></section>
 <section id="voices" class="split"><div><small>Member interviews</small><h2>メンバーインタビュー</h2></div>
 <!-- 掲載許可後、下のdiv内を差し替え。写真は <img class="media" src="assets/voice.jpg" alt="説明"> 動画は <video class="media" controls playsinline preload="none" src="assets/voice.mp4"></video> -->
 <div><p>ただいま、メンバーの声をご紹介する準備をしています。</p></div></section>
-<section id="next" class="sand split"><div><small>Challenge 2027</small><h2>2027年のチャレンジ</h2></div><p>仲間と一緒なら、どんな一歩を踏み出してみたいですか。<em>身近な日本文化を、世界の人に伝える。</em>たとえば、海外の方と食卓を囲んだとき。「いただきます」に込めた思いを伝えて、相手の国の食事の習慣も聞いてみる。そんな会話から、交流が始まります。<br><br>2027年の具体的な活動は、内容が決まり次第、こちらでご紹介します。</p></section>
-<section class="ink join" id="line"><small>Join us</small><h2>次の一歩を、ご一緒に。</h2><p>2027年の新規メンバー募集は準備中です。<br>ご興味のある方は、公式LINEでつながりませんか。</p><a class="btn" href="https://lin.ee/qvsABYA" target="_blank" rel="noopener">公式LINEを友だち追加する <span>↗</span></a></section>
+<section id="next" class="sand split"><div><small>Challenge 2027</small><h2>2027年のチャレンジ</h2></div><div><p>あなたが仲間と一緒に、初めて挑戦してみたいことは何ですか。</p>
+<p>2027年の具体的な活動については、<strong><time datetime="2027-01-28">1月28日</time>と<time datetime="2027-01-30">1月30日</time></strong>のZoom会でお話しします。</p>
+<p>Zoom会の詳細は公式LINEでご案内します。友だち追加をお願いします。</p>
+<a class="btn" href="https://line.me/R/ti/p/%40380sjdrf">公式LINEを友だち追加する <span>↗</span></a></div></section>
+<section class="split" id="openchat" aria-labelledby="chat-title">
+<div><small>LINE OpenChat</small><h2 id="chat-title">むすぶトーク🍙<wbr><span style="white-space:nowrap">TALK TodayJapan</span></h2>
+<p class="schedule">毎週土曜日 朝8時30分<span>参加無料</span></p></div>
+<div><p>土曜の朝、ライブトークを一緒に楽しみませんか。<br>LINEのオープンチャットで、毎週配信しています。</p>
+<a class="btn" href="https://line.me/ti/g2/f--5Som8ypb1GqFfeQjFsz-Ofv-t5VMqotPyOA?utm_source=invitation&amp;utm_medium=link_copy&amp;utm_campaign=default">オープンチャットに参加する <span aria-hidden="true">↗</span></a></div>
+</section>
+<section class="ink join" id="line"><small>Join us</small><h2>次の一歩を、ご一緒に。</h2><p>2027年の新規メンバー募集は準備中です。</p><p class="talent">アナタの才能はもっともっと光輝く！</p><p>ご興味のある方は、公式LINEでつながりませんか。</p><a class="btn" href="https://line.me/R/oaMessage/%40380sjdrf">公式LINEでトークを開く <span>↗</span></a></section>
 </main><footer><img width="145" src="logo.jpg" alt="Today Japan">© Today Japan株式会社<a href="#top">ページ上部へ ↑</a></footer>
 <script>
-const button=document.querySelector('button'),menu=document.querySelector('nav');
+const button=document.querySelector('header button'),menu=document.querySelector('nav');
 function toggle(show){menu.classList.toggle('open',show);button.setAttribute('aria-expanded',show);button.textContent=show?'閉じる　×':'MENU　☰'}
 button.onclick=()=>toggle(!menu.classList.contains('open'));menu.onclick=()=>toggle(false);document.onkeydown=e=>{if(e.key==='Escape')toggle(false)};
 const meetings=[
 ['03.16','お箸に宿る日本の心'],
 ['04.13','陰と陽／器を持つ「三手の法則」'],
-['05.11','一霊四魂とコミュニケーションカード'],
-['08.03','古事記入門　神様も「やらかす」'],
+['05.11','一霊四魂'],
+['08.03','古事記入門'],
 ['09.14','言葉と名前、言霊のちから'],
 ['10.09','干支の羅針盤'],
 ['11.09','50音図'],
 ['12.14','ご縁は天命が運んでくる']];
 document.querySelector('#dates').innerHTML=meetings.map(([date,title])=>'<div class="entry"><time>'+date+'</time>'+title+'</div>').join('');
+
+document.querySelectorAll('.reel-section').forEach(section=>{
+ const list=section.querySelector('.reel-list'), cards=[...list.children], [prev,next]=section.querySelectorAll('button');
+ const step=()=>cards[1].offsetLeft-cards[0].offsetLeft;
+ const current=()=>Math.max(0,Math.min(cards.length-1,Math.round(list.scrollLeft/(step()||1))));
+ function refresh(){const i=current();prev.disabled=i===0;next.disabled=i===cards.length-1;section.querySelector('output').textContent='0'+(i+1)+' / 0'+cards.length}
+ function move(d){list.scrollTo({left:(current()+d)*step(),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+ prev.onclick=()=>move(-1);next.onclick=()=>move(1);list.addEventListener('scroll',refresh,{passive:true});window.addEventListener('resize',refresh);refresh();
+});
 </script></html>
